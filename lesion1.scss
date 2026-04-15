@@ -208,3 +208,29 @@ header{
         }
     }
 }
+.sek6 {
+    background-color: #E5F0FD;
+    .divsek6 {
+        @include container();
+        .imgsekk6 img {
+            width: 600px;
+        }
+    }
+    .textsek6 {
+        @include text();
+        width: 360px;
+        p {
+            color: gray;
+        }
+        h4 {
+            color: $maincolor;
+        }
+    }
+    .imgsek6 {
+        display: flex;
+        align-items: center;
+    }
+}
+.sek7 {
+    @include container();
+}
