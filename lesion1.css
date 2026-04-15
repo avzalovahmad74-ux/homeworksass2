@@ -17,7 +17,8 @@ header {
   max-width: 1200px;
   margin: auto;
   padding: 20px;
-  margin-top: 30px;
+  margin-top: 50px;
+  margin-bottom: 50px;
 }
 
 header div {
@@ -56,7 +57,8 @@ header input {
   max-width: 1200px;
   margin: auto;
   padding: 20px;
-  margin-top: 30px;
+  margin-top: 50px;
+  margin-bottom: 50px;
 }
 
 .section1 aside {
@@ -84,8 +86,12 @@ header input {
   border-radius: 10px;
   border: none;
   font-size: 18px;
+  -webkit-box-shadow: 0px 0px 10px #217BF4;
+          box-shadow: 0px 0px 10px #217BF4;
   background-color: #E8F1FE;
   color: #217BF4;
+  -webkit-box-shadow: none;
+          box-shadow: none;
 }
 
 .section1 aside div button:first-child {
@@ -95,6 +101,8 @@ header input {
   border-radius: 10px;
   border: none;
   font-size: 18px;
+  -webkit-box-shadow: 0px 0px 10px #217BF4;
+          box-shadow: 0px 0px 10px #217BF4;
 }
 
 .section1 aside div button:last-child {
@@ -104,9 +112,13 @@ header input {
   border-radius: 10px;
   border: none;
   font-size: 18px;
+  -webkit-box-shadow: 0px 0px 10px #217BF4;
+          box-shadow: 0px 0px 10px #217BF4;
   background-color: white;
   border: 1px solid #217BF4;
   color: #217BF4;
+  -webkit-box-shadow: none;
+          box-shadow: none;
 }
 
 .sek2 {
@@ -122,7 +134,8 @@ header input {
   max-width: 1200px;
   margin: auto;
   padding: 20px;
-  margin-top: 30px;
+  margin-top: 50px;
+  margin-bottom: 50px;
 }
 
 .sek2 .divleft {
@@ -179,7 +192,8 @@ header input {
   max-width: 1200px;
   margin: auto;
   padding: 20px;
-  margin-top: 30px;
+  margin-top: 50px;
+  margin-bottom: 50px;
 }
 
 .sek3 .divsek3 {
@@ -251,6 +265,8 @@ header input {
   border-radius: 10px;
   border: none;
   font-size: 18px;
+  -webkit-box-shadow: 0px 0px 10px #217BF4;
+          box-shadow: 0px 0px 10px #217BF4;
 }
 
 .sek4 .textsek4 {
@@ -288,7 +304,8 @@ header input {
   max-width: 1200px;
   margin: auto;
   padding: 20px;
-  margin-top: 30px;
+  margin-top: 50px;
+  margin-bottom: 50px;
 }
 
 .sek4 .divsek4 .contast {
@@ -298,11 +315,12 @@ header input {
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
-  -webkit-box-shadow: 0px 0px 3px #c9c7c7;
-          box-shadow: 0px 0px 3px #c9c7c7;
-  width: 370px;
+  -webkit-box-shadow: 0px 0px 10px #e6e4e4;
+          box-shadow: 0px 0px 10px #e6e4e4;
+  width: 522px;
   padding: 10px;
   border-radius: 10px;
+  font-size: 18px;
 }
 
 .sek4 .divsek4 .contast div {
@@ -317,6 +335,76 @@ header input {
 }
 
 .sek4 .divsek4 .contast div p {
+  color: gray;
+}
+
+.sek5 .textdivsek5 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  text-align: center;
+  row-gap: 10px;
+  margin-top: 50px;
+  font-size: 20px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.sek5 .textdivsek5 h4 {
+  color: #217BF4;
+}
+
+.sek5 .textdivsek5 p {
+  color: gray;
+}
+
+.sek5 .textdivsek5 img {
+  margin-top: 20px;
+  width: 400px;
+}
+
+.sek5 .divsek5 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.sek5 .divsek5 .divsek55 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  text-align: center;
+  row-gap: 10px;
+  -webkit-box-shadow: 0px 0px 3px #d8d4d4;
+          box-shadow: 0px 0px 3px #d8d4d4;
+  padding: 30px 50px;
+  border-radius: 10px;
+}
+
+.sek5 .divsek5 .divsek55 p {
   color: gray;
 }
 /*# sourceMappingURL=lesion1.css.map */
